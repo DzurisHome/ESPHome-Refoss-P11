@@ -190,7 +190,7 @@ sensor:
       accuracy_decimals: 2
       #Overload Fuse
       on_value_range: #If you don't want Overload Fuse, Delete (on_value_range and below that)
-        - above: 3400
+        - above: 3000
           then:
             - switch.turn_off: relay
             - logger.log: "Overload Fuse | Socket OFF"
